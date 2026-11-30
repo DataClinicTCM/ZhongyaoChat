@@ -196,7 +196,7 @@ flowchart LR
 ## 版权与数据说明
 
 - 本项目代码可自由阅读、修改，用于学习与研究。
-- `data/kg_store.rds`、`data/ZHYH.rds`、`embeddings.rds` 由《中华药海（精华本）》正文抽取或编码而来，属该书的衍生内容，**著作权归原作者及出版方**，仅随仓库供学习研究使用，不得商用或二次分发。
+- `data/kg_store.rds`、`data/ZHYH.rds`、`embeddings.rds` 由《中华药海（精华本）》正文抽取或编码而来，属该书的衍生内容，**因著作权问题不便上传**。
 - `www/china.json`、`data/geo/` 中的地理数据分别来自 DataV 与 GADM，使用时请遵循各自许可（GADM 限非商业用途）。
 - 若你是转载或二次使用者，请自行确认上述合规要求。
 
