@@ -1,0 +1,29 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: ZhongyaoChat
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: zhizheng
+    family-names: Xing
+    email: mr_xingzz@163.com
+    affiliation: DataClinicTCM
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24672138
+url: >-
+  https://dataclinictcm-zhongyaochat.share.connect.posit.cloud/
+abstract: >-
+  a shiny-based interactive platform for TCM literature
+  mining and intelligent Q&A using large language models
+keywords:
+  - Chinese Medicine Sea(Essence Edition)
+  - large language model
+  - shiny
+license: MIT
+version: v1.0.0
+date-released: '2026-11-24'
